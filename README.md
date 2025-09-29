@@ -1,4 +1,4 @@
-# 📒 Contact Book - CodSoft Task 5
+# 📒 Contact Book.py
 
 This is a simple *Python Contact Book* project developed as part of *CodSoft Internship Task 5*.  
 The program allows you to *add, view, search, update, and delete contacts*, storing all data in a JSON file to ensure it persists even after you exit.
